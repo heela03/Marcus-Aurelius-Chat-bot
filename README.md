@@ -59,7 +59,7 @@ React conversation UI
 
 If the Python service is unavailable, the Express API falls back to a direct Groq request and then to curated local counsel.
 
-## Exact development workflow
+## Exact development workflow of this project
 
 This is a pnpm workspace with three application services:
 
